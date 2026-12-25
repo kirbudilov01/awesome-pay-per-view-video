@@ -4,7 +4,7 @@
 
 Pay-per-view (CPM) distribution means a brand pays for counted views of short videos that creators publish on their own channels, instead of paying per video or per post. This list covers both sides: brands that buy views, and clippers or creators who get paid for them.
 
-**Disclosure:** this list is maintained by the team behind [WANT2VIEW](https://want2view.com), which is one of the networks listed below. Competitors are listed on the same terms, alphabetically, with one-liners taken from their own public pages. Prices change: check the source before you buy. Corrections are welcome via pull request, especially from the listed companies. Last reviewed: 2026-12-25.
+**Disclosure:** this list is maintained by the team behind [WANT2VIEW](https://want2view.com) (founder: Kirill Budilov, [X](https://x.com/kirillfbc)), which is one of the networks listed below. Competitors are listed on the same terms, alphabetically, with one-liners taken from their own public pages. Prices change: check the source before you buy. Corrections are welcome via pull request, especially from the listed companies. Last reviewed: 2026-12-25.
 
 ## Contents
 
@@ -38,7 +38,7 @@ The brand sends one brief; the network's creators produce and publish videos on 
 - [Clipur](https://www.clipur.com/) - Clipping campaigns with vetted clippers across X, TikTok, Instagram and YouTube Shorts; launched via a call.
 - [Clouted](https://clouted.com/) - Distribution marketing for music, entertainment, gaming and brands.
 - [FindClout](https://findclout.com/) - Network of meme, sports, finance and news pages making native posts; the brand approves each post and pays per verified view at a CPM ceiling set before launch.
-- [WANT2VIEW](https://want2view.com/) - Short-video distribution network billed at one published rate, $1 per 1,000 verified views, for clipping, AI creative, UGC and logo placements; YouTube Shorts first; tests from $300. *(Maintainer's product.)*
+- [WANT2VIEW](https://want2view.com/) - Managed short-video distribution network run by an in-house team with its own creators, which launches dedicated channels per project; one published rate, $1 per 1,000 verified views, for clipping, AI creative, UGC and logo placements; YouTube Shorts first; $300 minimum top-up. *(Maintainer's product.)*
 
 ## Clipping and UGC campaign marketplaces
 
