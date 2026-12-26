@@ -80,10 +80,12 @@ Self-serve: the brand posts a campaign, sets the rate, and reviews submissions.
 
 - [ClippingAlpha MCP](https://github.com/ClippingAlpha/clippingalpha-mcp) - Live clipping campaign data for AI assistants.
 - [WANT2VIEW CLI + MCP](https://github.com/kirbudilov01/want2view-cli) - Open-source CLI and remote MCP server for short-video research from Codex, Claude and Cursor (`npx want2view`). *(Maintainer's project.)*
+- [WANT2VIEW Agent API + MCP](https://want2view.com/developers/agents/) - Open API and remote MCP server (`/mcp/brands`) that lets an AI agent run a free Shorts audit, get a views → clicks → sign-ups forecast and file a campaign request; a human signs up and pays. *(Maintainer's project.)*
 
 ## Open data and calculators
 
 - [shorts-campaign-cpm-calculator](https://github.com/kirbudilov01/shorts-campaign-cpm-calculator) - Static calculator (budget to verified views, fees, payout split, fraud and threshold effects) plus a sourced CSV of public pricing models of clipping platforms. *(Maintainer's project.)*
+- [Free YouTube Shorts audit (WANT2VIEW)](https://want2view.com/audit/) - Paste a product URL; get median/p75 views of recent Shorts in the niche, the top 10 Shorts and channels, title hooks and formats, built from public YouTube data. *(Maintainer's project.)*
 
 ## Guides
 
@@ -97,6 +99,10 @@ Most guides on this topic are written by vendors; the author is named in bracket
 - [Pay-per-view short-video distribution, explained (WANT2VIEW)](https://want2view.com/guides/pay-per-view-short-video/) - What $1 CPM buys, the math, and how views are verified.
 - [Pay-per-view clipping platforms compared (WANT2VIEW)](https://want2view.com/compare/clipping-platforms/) - Pricing models side by side, with sources.
 - [Short-video cost per 1,000 views (WANT2VIEW)](https://want2view.com/guides/cost-per-1000-views-short-video/) - Comparing clipping, UGC, influencer and ad offers on cost per 1,000 verified views.
+- [How much a clipping campaign costs (WANT2VIEW)](https://want2view.com/guides/clipping-campaign-cost/) - Budget math per 1,000 views, platform fees and minimums, with sources.
+- [How to pay clippers per view (WANT2VIEW)](https://want2view.com/guides/how-to-pay-clippers-per-view/) - Payout models, view thresholds, caps and verification.
+- [Content Rewards vs. WANT2VIEW (WANT2VIEW)](https://want2view.com/compare/whop-content-rewards-vs-want2view/) - Marketplace vs. managed model; competitor facts sourced from its own FAQ.
+- [UGC ads cost (WANT2VIEW)](https://want2view.com/guides/ugc-ads-cost/) - Per-video UGC pricing vs. paying per verified view.
 
 ## Related lists
 
